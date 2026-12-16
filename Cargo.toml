@@ -1,0 +1,26 @@
+[package]
+name = "tiny-symmetric"
+version = "0.3.0"
+edition = "2024"
+
+description = "tiny symmetric crate"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+
+[features]
+default = []
+# SHA-2 / SHA-3 / SHAKE digests.
+hash = []
+
+[dependencies]
+inout = "0.2.6"
+hybrid-array = "0.4.15"
+openssl-sys = "0.9.118"
+
+[dev-dependencies]
+criterion = "0.5"
+aes-gcm = "0.10"
+
+[[bench]]
+name = "gcm"
+harness = false
