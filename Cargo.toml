@@ -3,6 +3,7 @@ name = "tiny-symmetric"
 version = "0.3.0"
 edition = "2024"
 
+repository = "https://github.com/HHM1933/tiny-symmetric"
 description = "tiny symmetric crate"
 license = "MIT OR Apache-2.0"
 readme = "README.md"
